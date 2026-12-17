@@ -1,0 +1,16 @@
+{
+  "name": "Rahman & Associates",
+  "tagline": "",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Rahman & Associates",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "",
+  "phone": "",
+  "address": "",
+  "social": []
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Practice areas — Rahman & Associates",
+  "description": "Land, corporate, family, criminal, tax, immigration, banking and intellectual property practice areas at Rahman & Associates, Dhaka. Consultation booked on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Practice areas — Rahman & Associates",
+    "description": "Eight practice areas, one standard of preparation. Consultations at Gulshan and Motijheel, booked on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Practice areas — Rahman & Associates",
+    "description": "Eight practice areas at a Dhaka chambers: land, corporate, family, criminal, tax, immigration, banking and intellectual property.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Rahman & Associates"
+    },
+    "about": {
+      "@type": "LegalService",
+      "name": "Rahman & Associates",
+      "telephone": "+88029884521"
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0B1220\">"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Rahman & Associates — Advocates & Legal Consultants, Dhaka",
+  "description": "A Dhaka law chambers since 1998. Land, corporate, family, criminal, tax, immigration, banking and IP counsel — with consultation requests handled directly on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Rahman & Associates — Clear counsel. Strong representation.",
+    "description": "Advocates in Gulshan and Motijheel. Eight practice areas, six advocates, and consultations booked directly on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Rahman & Associates — Clear counsel. Strong representation.",
+    "description": "Advocates in Gulshan and Motijheel. Consultations booked directly on WhatsApp."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Rahman & Associates",
+    "description": "Advocates and legal consultants in Dhaka practising land, corporate, family, criminal, tax, immigration, banking and intellectual property law.",
+    "url": "https://rahmanassociates.com.bd/",
+    "telephone": "+88029884521",
+    "email": "chambers@rahmanassociates.com.bd",
+    "priceRange": "৳৳",
+    "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "House 42 (3rd floor), Road 11, Block C, Gulshan-1",
+      "addressLocality": "Dhaka",
+      "postalCode": "1212",
+      "addressCountry": "BD"
+    },
+    "areaServed": [
+      "Dhaka",
+      "Chattogram",
+      "Sylhet",
+      "Bangladesh"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Saturday",
+          "Sunday",
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday"
+        ],
+        "opens": "10:00",
+        "closes": "19:00"
+      }
+    ],
+    "knowsLanguage": [
+      "bn",
+      "en"
+    ],
+    "sameAs": [
+      "https://facebook.com/",
+      "https://instagram.com/",
+      "https://youtube.com/"
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0B1220\">"
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Legal article illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#16233A"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D6BC83"/>
+      <stop offset="1" stop-color="#8A6D3A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <g stroke="#B89B5E" stroke-opacity=".18" fill="none">
+    <path d="M0 620h1200"/><path d="M0 560h1200"/><path d="M0 680h1200"/>
+    <circle cx="980" cy="170" r="150"/>
+    <circle cx="980" cy="170" r="190"/>
+  </g>
+  <g fill="none" stroke="url(#gold)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(420 150) scale(1.6)">
+    <path d="M24 8.5v28"/><path d="M14.5 40h19"/><path d="M18 36.5h12"/>
+    <circle cx="24" cy="8.5" r="2.1"/>
+    <path d="M7.5 14.5h33"/>
+    <path d="M7.5 14.5 2.5 26"/><path d="M7.5 14.5 12.5 26"/>
+    <path d="M1.5 26h12a6 6 0 0 1-12 0Z"/>
+    <path d="M40.5 14.5 35.5 26"/><path d="M40.5 14.5 45.5 26"/>
+    <path d="M34.5 26h12a6 6 0 0 1-12 0Z"/>
+  </g>
+  <text x="600" y="640" text-anchor="middle" font-family="Georgia, serif" font-size="30" letter-spacing="10" fill="#F5F3EF" fill-opacity=".45">RAHMAN &amp; ASSOCIATES</text>
+</svg>

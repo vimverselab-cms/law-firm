@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Rahman and Associates monogram">
+  <rect width="64" height="64" rx="12" fill="#0B1220"/>
+  <rect x="1" y="1" width="62" height="62" rx="11" fill="none" stroke="#B89B5E" stroke-opacity=".55"/>
+  <g fill="none" stroke="#B89B5E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" transform="translate(8 6) scale(.95)">
+    <path d="M24 8.5v28"/><path d="M14.5 40h19"/><path d="M18 36.5h12"/>
+    <circle cx="24" cy="8.5" r="2.1"/>
+    <path d="M7.5 14.5h33"/>
+    <path d="M7.5 14.5 2.5 26"/><path d="M7.5 14.5 12.5 26"/>
+    <path d="M1.5 26h12a6 6 0 0 1-12 0Z"/>
+    <path d="M40.5 14.5 35.5 26"/><path d="M40.5 14.5 45.5 26"/>
+    <path d="M34.5 26h12a6 6 0 0 1-12 0Z"/>
+  </g>
+</svg>

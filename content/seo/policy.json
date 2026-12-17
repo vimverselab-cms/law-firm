@@ -1,0 +1,40 @@
+{
+  "title": "Policies — privacy, terms, fees and booking — Rahman & Associates",
+  "description": "Privacy, terms of use, fees and refunds, and the consultation booking policy for Rahman & Associates, Dhaka. No server, no online payment, WhatsApp handoff.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1436450412740-6b988f486c6b?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Policies — Rahman & Associates",
+    "description": "Privacy, terms, fees and refunds, and booking policy for a Dhaka law chambers.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Policies — Rahman & Associates",
+    "description": "Privacy, terms of use, fees and refunds, and the consultation booking policy for a Dhaka law chambers.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Rahman & Associates"
+    },
+    "about": {
+      "@type": "LegalService",
+      "name": "Rahman & Associates",
+      "telephone": "+88029884521"
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0B1220\">"
+  ]
+}

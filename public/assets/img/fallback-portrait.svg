@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Portrait placeholder">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16233A"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D6BC83"/>
+      <stop offset="1" stop-color="#8A6D3A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#ink)"/>
+  <circle cx="400" cy="380" r="260" fill="#B89B5E" fill-opacity=".08"/>
+  <circle cx="400" cy="380" r="200" fill="none" stroke="#B89B5E" stroke-opacity=".25"/>
+  <g fill="url(#gold)" fill-opacity=".85">
+    <circle cx="400" cy="356" r="108"/>
+    <path d="M212 760c0-104 84-188 188-188s188 84 188 188v96H212v-96Z"/>
+  </g>
+  <g fill="none" stroke="#0B1220" stroke-opacity=".25" stroke-width="2">
+    <circle cx="400" cy="356" r="108"/>
+    <path d="M212 760c0-104 84-188 188-188s188 84 188 188"/>
+  </g>
+  <text x="400" y="880" text-anchor="middle" font-family="Georgia, serif" font-size="42" letter-spacing="8" fill="#F5F3EF" fill-opacity=".55">R &amp; A</text>
+</svg>

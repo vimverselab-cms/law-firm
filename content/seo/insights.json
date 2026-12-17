@@ -1,0 +1,35 @@
+{
+  "title": "Legal insights — Rahman & Associates",
+  "description": "Plain-language notes on Bangladeshi law from the chambers — land titles, company compliance, inheritance, criminal procedure, VAT and immigration.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Legal insights — Rahman & Associates",
+    "description": "Notes on Bangladeshi law written before you need them: property, corporate, family, criminal, tax and immigration.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Legal insights — Rahman & Associates",
+    "description": "Plain-language notes on Bangladeshi law from a Dhaka chambers.",
+    "publisher": {
+      "@type": "LegalService",
+      "name": "Rahman & Associates"
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0B1220\">"
+  ]
+}

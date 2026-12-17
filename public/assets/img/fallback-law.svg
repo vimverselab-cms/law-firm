@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Scales of justice illustration">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F3EF"/>
+      <stop offset="1" stop-color="#E7E2D7"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C6127"/>
+      <stop offset=".5" stop-color="#B89B5E"/>
+      <stop offset="1" stop-color="#7C6127"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#B89B5E" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#B89B5E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#paper)"/>
+  <rect width="800" height="600" fill="url(#halo)"/>
+  <circle cx="400" cy="290" r="190" fill="none" stroke="#B89B5E" stroke-opacity=".35"/>
+  <circle cx="400" cy="290" r="164" fill="none" stroke="#0B1220" stroke-opacity=".08"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M400 140v300"/>
+    <path d="M320 470h160"/>
+    <path d="M355 436h90"/>
+    <circle cx="400" cy="140" r="10" fill="#B89B5E" stroke="none"/>
+    <path d="M290 190h220"/>
+    <path d="M290 190 240 300"/><path d="M290 190 340 300"/>
+    <path d="M223 300h134a67 67 0 0 1-134 0Z" fill="#B89B5E" fill-opacity=".1"/>
+    <path d="M510 190 460 300"/><path d="M510 190 560 300"/>
+    <path d="M443 300h134a67 67 0 0 1-134 0Z" fill="#B89B5E" fill-opacity=".1"/>
+    <path d="M355 470 320 500h160l-35-30" />
+  </g>
+  <text x="400" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="6" fill="#0B1220" fill-opacity=".55">RAHMAN &amp; ASSOCIATES</text>
+</svg>
